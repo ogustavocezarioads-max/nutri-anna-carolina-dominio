@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Nutricionista Anna Carolina — Acompanhamento nutricional em São Gonçalo e Icaraí. Especialista em emagrecimento feminino e bariátrica.">
+<title>Acompanhamento Nutricional — Anna Carolina</title>
+
+<!-- DNS prefetch -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<!-- Preload imagem LCP -->
+<link rel="preload" as="image" href="img/foto_main.webp" type="image/webp">
+
+<!-- Fontes só o necessário -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=DM+Sans:wght@400;500&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=DM+Sans:wght@400;500&display=swap"></noscript>
+
+<!-- Meta Pixel async -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','700410568538422');fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=700410568538422&ev=PageView&noscript=1"/></noscript>
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --nude:#F5EDE4;--nude-dark:#EAD9CB;--terra:#C17F5A;--terra-d:#9A5E3D;
+  --verde:#4A6741;--verde-l:#EEF2ED;--off:#FDFAF7;
+  --td:#2C1F18;--tm:#6B4F40;--tl:#A0836E;--w:#fff;
+  --br:rgba(193,127,90,0.2);
+  font-family:'DM Sans',system-ui,sans-serif;
+}
+html{scroll-behavior:smooth}
+body{background:var(--off);color:var(--td);font-size:16px;line-height:1.7}
+img{max-width:100%;height:auto;display:block}
+/* HERO */
+.hero{background:var(--nude);padding:68px 20px 60px;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-50px;right:-50px;width:200px;height:200px;border-radius:50%;background:rgba(193,127,90,.09);pointer-events:none}
+.hero::after{content:'';position:absolute;bottom:-60px;left:-30px;width:160px;height:160px;border-radius:50%;background:rgba(74,103,65,.07);pointer-events:none}
+.tag{display:inline-block;font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--terra);font-weight:500;margin-bottom:16px}
+h1{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(34px,7vw,58px);font-weight:500;line-height:1.14;color:var(--td);max-width:640px;margin:0 auto 20px}
+h1 em{font-style:italic;color:var(--terra)}
+.sub{font-size:15px;color:var(--tm);max-width:480px;margin:0 auto 32px;line-height:1.75}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#25D366;color:#fff;font-size:14px;font-weight:600;padding:14px 36px;border-radius:60px;text-decoration:none;transition:background .2s}
+.btn:hover{background:#20BA5C}
+.btn::before{content:'';display:block;width:20px;height:20px;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg' fill='%23fff'%3E%3Cpath d='M12.031 0C5.385 0 0 5.386 0 12.038c0 2.124.553 4.195 1.604 6.014L.273 23.515l5.59-1.465a12.002 12.002 0 006.168 1.688c6.643 0 12.028-5.386 12.028-12.038C24.059 5.386 18.674 0 12.031 0zm-.008 21.734c-1.802 0-3.568-.484-5.116-1.403l-.367-.217-3.803.997.997-3.708-.238-.379A9.998 9.998 0 012.008 11.93c0-5.503 4.478-9.982 9.982-9.982 5.503 0 9.982 4.478 9.982 9.982s-4.479 9.982-9.983 9.982zm5.474-7.468c-.3-.15-1.776-.879-2.053-.979-.276-.1-.476-.15-.676.15-.2.3-.776.979-.951 1.179-.176.2-.351.226-.651.076a8.411 8.411 0 01-2.479-1.533 9.24 9.24 0 01-1.713-2.133c-.176-.3.018-.461.168-.611.135-.135.3-.35.45-.526.15-.175.2-.3.3-.5.1-.2.05-.375-.025-.526-.075-.15-.675-1.626-.925-2.226-.24-.585-.487-.506-.675-.516-.176-.009-.376-.009-.576-.009a1.096 1.096 0 00-.791.368c-.276.3-1.052 1.026-1.052 2.502 0 1.476 1.077 2.902 1.227 3.102.15.2 2.116 3.23 5.122 4.529.715.309 1.273.494 1.708.632.717.227 1.369.195 1.886.118.577-.086 1.776-.726 2.026-1.426.25-.7.25-1.302.175-1.426-.075-.125-.276-.2-.576-.35z'/%3E%3C/svg%3E");background-size:contain;background-repeat:no-repeat;}
+.trust{margin-top:22px;font-size:12px;color:var(--tl)}
+/* LAYOUT */
+section{padding:60px 20px}
+.c{max-width:700px;margin:0 auto}
+.cw{max-width:920px;margin:0 auto}
+.stag{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--terra);font-weight:500;margin-bottom:8px}
+h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(24px,5vw,38px);font-weight:500;line-height:1.2;color:var(--td);margin-bottom:16px}
+h2 em{font-style:italic;color:var(--terra)}
+.lead{font-size:15px;color:var(--tm);line-height:1.8;margin-bottom:12px}
+p{color:var(--tm);margin-bottom:10px;line-height:1.8;font-size:15px}
+/* DOR */
+.dor{background:var(--w)}
+.dor-list{list-style:none;margin-top:24px;display:flex;flex-direction:column;gap:12px}
+.dor-list li{font-size:14px;color:var(--tm);padding:14px 16px;background:var(--nude);border-radius:8px;border-left:3px solid var(--terra)}
+/* REFRAME */
+.reframe{background:var(--verde-l);border-top:1px solid rgba(74,103,65,.12);border-bottom:1px solid rgba(74,103,65,.12);text-align:center}
+.reframe blockquote{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(18px,4vw,30px);font-weight:500;font-style:italic;color:var(--verde);max-width:600px;margin:0 auto;line-height:1.4}
+/* MÉTODO */
+.metodo{background:var(--off)}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:32px}
+.card{background:var(--w);border:1px solid var(--br);border-radius:12px;padding:20px 18px}
+.cn{font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;font-weight:500;color:var(--nude-dark);line-height:1;margin-bottom:6px}
+.card h3{font-size:13px;font-weight:500;color:var(--td);margin-bottom:4px}
+.card p{font-size:12px;color:var(--tl);line-height:1.6;margin:0}
+/* INCLUSO */
+.incluso{background:var(--nude)}
+.ck-list{list-style:none;margin-top:24px;display:flex;flex-direction:column;gap:10px}
+.ck-list li{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--tm)}
+.ck{width:18px;height:18px;border-radius:50%;background:var(--verde);flex-shrink:0;display:flex;align-items:center;justify-content:center}
+.ck svg{width:9px;height:9px}
+/* PARA QUEM */
+.pq{background:var(--w)}
+.pq-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+.pqc{padding:18px;border-radius:8px;font-size:13px;color:var(--tm);line-height:1.6}
+.pqc.y{background:var(--verde-l);border:1px solid rgba(74,103,65,.18)}
+.pqc.n{background:#FDF4F2;border:1px solid rgba(193,90,60,.18)}
+.pql{font-size:9px;letter-spacing:2px;text-transform:uppercase;font-weight:500;margin-bottom:10px}
+.pqc.y .pql{color:var(--verde)}
+.pqc.n .pql{color:#C15A3C}
+.pqc ul{list-style:none;display:flex;flex-direction:column;gap:6px}
+.pqc ul li::before{content:'— ';opacity:.4}
+/* DEPOIMENTOS */
+.deps{background:var(--nude)}
+.dep-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:28px}
+.dep-card{background:var(--w);border-radius:12px;overflow:hidden;border:1px solid var(--br)}
+.dep-card img{width:100%;display:block}
+.dep-info{padding:10px 12px}
+.badge{display:inline-block;background:var(--verde-l);color:var(--verde);font-size:10px;font-weight:500;padding:2px 8px;border-radius:20px}
+/* SOBRE */
+.sobre{background:var(--w)}
+.sobre-in{display:flex;gap:40px;align-items:flex-start}
+.fotos{display:flex;flex-direction:column;gap:8px;flex-shrink:0;width:180px}
+.foto-main{width:180px;height:240px;border-radius:90px 90px 14px 14px;overflow:hidden;border:3px solid var(--nude-dark)}
+.foto-main img{width:100%;height:100%;object-fit:cover;object-position:top}
+.foto-thumbs{display:flex;gap:6px}
+.foto-thumbs img{width:87px;height:87px;border-radius:8px;object-fit:cover;object-position:top;border:2px solid var(--nude-dark)}
+/* GOOGLE */
+.gstrip{background:var(--w);border-top:1px solid var(--br);padding:24px 20px;text-align:center}
+.gin{display:inline-flex;align-items:center;gap:12px;background:var(--nude);padding:12px 20px;border-radius:60px;border:1px solid var(--br)}
+.gstars{color:#F4B400;font-size:16px}
+.gtxt{font-size:12px;color:var(--tm)}
+.gtxt strong{color:var(--td)}
+.gtxt a{color:var(--terra);text-decoration:none;font-weight:500}
+/* CTA FINAL */
+.ctaf{background:var(--terra);text-align:center;padding:64px 20px}
+.ctaf h2{color:#fff}
+.ctaf h2 em{color:var(--nude)}
+.ctaf p{color:rgba(255,255,255,.85);font-size:15px;max-width:440px;margin:12px auto 28px}
+.btn-w{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#fff;color:#25D366;font-size:14px;font-weight:600;padding:14px 40px;border-radius:60px;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.05);transition:transform .2s}
+.btn-w:hover{transform:translateY(-2px)}
+.btn-w::before{content:'';display:block;width:20px;height:20px;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg' fill='%2325D366'%3E%3Cpath d='M12.031 0C5.385 0 0 5.386 0 12.038c0 2.124.553 4.195 1.604 6.014L.273 23.515l5.59-1.465a12.002 12.002 0 006.168 1.688c6.643 0 12.028-5.386 12.028-12.038C24.059 5.386 18.674 0 12.031 0zm-.008 21.734c-1.802 0-3.568-.484-5.116-1.403l-.367-.217-3.803.997.997-3.708-.238-.379A9.998 9.998 0 012.008 11.93c0-5.503 4.478-9.982 9.982-9.982 5.503 0 9.982 4.478 9.982 9.982s-4.479 9.982-9.983 9.982zm5.474-7.468c-.3-.15-1.776-.879-2.053-.979-.276-.1-.476-.15-.676.15-.2.3-.776.979-.951 1.179-.176.2-.351.226-.651.076a8.411 8.411 0 01-2.479-1.533 9.24 9.24 0 01-1.713-2.133c-.176-.3.018-.461.168-.611.135-.135.3-.35.45-.526.15-.175.2-.3.3-.5.1-.2.05-.375-.025-.526-.075-.15-.675-1.626-.925-2.226-.24-.585-.487-.506-.675-.516-.176-.009-.376-.009-.576-.009a1.096 1.096 0 00-.791.368c-.276.3-1.052 1.026-1.052 2.502 0 1.476 1.077 2.902 1.227 3.102.15.2 2.116 3.23 5.122 4.529.715.309 1.273.494 1.708.632.717.227 1.369.195 1.886.118.577-.086 1.776-.726 2.026-1.426.25-.7.25-1.302.175-1.426-.075-.125-.276-.2-.576-.35z'/%3E%3C/svg%3E");background-size:contain;background-repeat:no-repeat;}
+.ctrust{margin-top:14px;font-size:11px;color:rgba(255,255,255,.5)}
+/* FAQ */
+.faq{background:var(--off)}
+.faq-list{margin-top:28px}
+.fi{border-bottom:1px solid var(--br);padding:16px 0;cursor:pointer}
+.fi:first-child{border-top:1px solid var(--br)}
+.fq{font-size:14px;font-weight:500;color:var(--td);display:flex;justify-content:space-between;align-items:center;gap:12px;user-select:none}
+.ficon{width:16px;height:16px;border-radius:50%;background:var(--nude);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:14px;color:var(--terra);transition:transform .2s}
+.fa{font-size:13px;color:var(--tl);line-height:1.7;margin-top:8px;display:none}
+.fi.open .ficon{transform:rotate(45deg)}
+.fi.open .fa{display:block}
+/* FOOTER */
+footer{background:var(--td);text-align:center;padding:24px 20px}
+footer p{font-size:11px;color:rgba(255,255,255,.4);margin:0}
+footer a{color:rgba(255,255,255,.5);text-decoration:none}
+/* STICKY */
+.sticky{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--br);padding:10px 16px;display:none;justify-content:center;z-index:100;box-shadow:0 -2px 12px rgba(0,0,0,.06)}
+.sticky a{display:flex;align-items:center;justify-content:center;gap:8px;background:#25D366;color:#fff;font-size:14px;font-weight:600;padding:12px;border-radius:60px;text-decoration:none;width:100%}
+.sticky a::before{content:'';display:block;width:18px;height:18px;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg' fill='%23fff'%3E%3Cpath d='M12.031 0C5.385 0 0 5.386 0 12.038c0 2.124.553 4.195 1.604 6.014L.273 23.515l5.59-1.465a12.002 12.002 0 006.168 1.688c6.643 0 12.028-5.386 12.028-12.038C24.059 5.386 18.674 0 12.031 0zm-.008 21.734c-1.802 0-3.568-.484-5.116-1.403l-.367-.217-3.803.997.997-3.708-.238-.379A9.998 9.998 0 012.008 11.93c0-5.503 4.478-9.982 9.982-9.982 5.503 0 9.982 4.478 9.982 9.982s-4.479 9.982-9.983 9.982zm5.474-7.468c-.3-.15-1.776-.879-2.053-.979-.276-.1-.476-.15-.676.15-.2.3-.776.979-.951 1.179-.176.2-.351.226-.651.076a8.411 8.411 0 01-2.479-1.533 9.24 9.24 0 01-1.713-2.133c-.176-.3.018-.461.168-.611.135-.135.3-.35.45-.526.15-.175.2-.3.3-.5.1-.2.05-.375-.025-.526-.075-.15-.675-1.626-.925-2.226-.24-.585-.487-.506-.675-.516-.176-.009-.376-.009-.576-.009a1.096 1.096 0 00-.791.368c-.276.3-1.052 1.026-1.052 2.502 0 1.476 1.077 2.902 1.227 3.102.15.2 2.116 3.23 5.122 4.529.715.309 1.273.494 1.708.632.717.227 1.369.195 1.886.118.577-.086 1.776-.726 2.026-1.426.25-.7.25-1.302.175-1.426-.075-.125-.276-.2-.576-.35z'/%3E%3C/svg%3E");background-size:contain;background-repeat:no-repeat;}
+/* MODAL WHATSAPP */
+.modal-overlay{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(44,31,24,.6);display:none;align-items:center;justify-content:center;z-index:999;backdrop-filter:blur(4px);padding:20px}
+.modal-overlay.active{display:flex}
+.modal-box{background:var(--w);padding:32px 24px;border-radius:16px;max-width:400px;width:100%;position:relative;border:1px solid var(--br);box-shadow:0 12px 40px rgba(0,0,0,.15)}
+.mc{position:absolute;top:16px;right:16px;background:var(--nude);border:none;width:32px;height:32px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--tm);font-size:18px;transition:background .2s}
+.mc:hover{background:var(--nude-dark);color:var(--td)}
+.modal-box h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;font-weight:500;color:var(--td);margin-bottom:8px;line-height:1.2;padding-right:20px}
+.modal-box p{font-size:13px;color:var(--tm);margin-bottom:20px;line-height:1.6}
+.fg{margin-bottom:14px}
+.fg label{display:block;font-size:13px;font-weight:500;color:var(--td);margin-bottom:6px}
+.fg select,.fg input{width:100%;padding:10px 12px;border:1px solid var(--nude-dark);border-radius:8px;font-family:inherit;font-size:14px;color:var(--td);background:var(--off);outline:none;transition:border .2s;cursor:pointer}
+.fg select:focus,.fg input:focus{border-color:var(--terra)}
+.btn-m{display:block;width:100%;background:var(--verde);color:#fff;font-size:14px;font-weight:500;padding:14px;border-radius:60px;text-align:center;border:none;cursor:pointer;margin-top:20px;transition:background .2s}
+.btn-m:hover{background:#3E5736}
+/* RESPONSIVE */
+@media(max-width:600px){
+  .pq-grid{grid-template-columns:1fr}
+  .sobre-in{flex-direction:column;align-items:center;text-align:center}
+  .fotos{width:100%;align-items:center}
+  .sticky{display:flex}
+  body{padding-bottom:70px}
+  .grid4{grid-template-columns:1fr 1fr}
+  .dep-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="c">
+    <span class="tag">Atendimento particular | Online e presencial | Programa de acompanhamento</span>
+    <h1>Chega de começar,<br>desistir e <em>culpar você mesma.</em></h1>
+    <p class="sub">Um acompanhamento pensado para mulheres com rotina real — que já tentaram antes e precisam de uma estratégia que funcione de verdade.</p>
+    <div style="font-size:14px;color:var(--tm);margin-bottom:28px;line-height:1.6;font-style:italic;padding:12px;background:var(--w);border-left:3px solid var(--terra);border-radius:4px;text-align:left">
+      <strong>Atendimento particular, individualizado e com acompanhamento próximo.</strong><br>
+      Não trabalhamos com convênio. O foco aqui é um acompanhamento nutricional estratégico e personalizado. Ideal para mulheres que querem resultado com suporte real, e não apenas uma consulta isolada.
+    </div>
+    <a href="https://wa.me/5521991009723" class="btn" target="_blank" rel="noopener">Quero entender o acompanhamento</a>
+    <p class="trust" style="margin-top:16px">Atendimento em São Gonçalo e Icaraí · Niterói</p>
+  </div>
+</section>
+
+<section class="dor">
+  <div class="c">
+    <p class="stag">Isso te parece familiar?</p>
+    <h2>Você já fez tudo <em>certo</em>… e mesmo assim não funcionou.</h2>
+    <p class="lead">Não é falta de vontade. É que o método que você usou não foi feito para a sua vida real.</p>
+    <ul class="dor-list">
+      <li>Você já foi em nutricionista antes, mas a dieta nunca encaixava na sua rotina e você acabava abandonando.</li>
+      <li>Você come bem de manhã, mas quando o estresse do trabalho bate, vai tudo por água abaixo — e a culpa vem junto.</li>
+      <li>Você perdeu peso antes, mas ele voltou. E cada ciclo de tentativa e desistência foi ficando mais pesado emocionalmente.</li>
+      <li>Você não quer viver presa a uma lista de proibidos — quer uma solução que funcione na vida que você tem hoje.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="reframe">
+  <div class="c">
+    <blockquote>"O problema nunca foi você. Foi o método que não foi feito para a sua realidade."</blockquote>
+  </div>
+</section>
+
+<section class="metodo">
+  <div class="cw">
+    <div style="text-align:center;margin-bottom:4px"><p class="stag">Como funciona</p></div>
+    <h2 style="text-align:center">Um acompanhamento feito<br>para a <em>sua vida real</em></h2>
+    <p style="text-align:center;max-width:480px;margin:0 auto;color:var(--tl);font-size:14px">Programa de 3 meses com estratégia, suporte e plano adaptado a você.</p>
+    <div class="grid4">
+      <div class="card"><div class="cn">01</div><h3>Avaliação completa</h3><p>Entendemos quem você é, como é o seu dia e o que realmente está travando o seu emagrecimento.</p></div>
+      <div class="card"><div class="cn">02</div><h3>Plano personalizado</h3><p>Uma estratégia alimentar construída para a sua rotina — com estresse, correria e os dias difíceis.</p></div>
+      <div class="card"><div class="cn">03</div><h3>Acompanhamento contínuo</h3><p>Suporte real durante todo o processo. Ajustes sempre que a vida apertar.</p></div>
+      <div class="card"><div class="cn">04</div><h3>Manutenção do resultado</h3><p>O foco não é só perder peso. É sustentar o resultado e acabar com o ciclo de recomeços.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="incluso">
+  <div class="c">
+    <p class="stag">O que está incluso</p>
+    <h2>Tudo que você precisa<br>em <em>um só lugar</em></h2>
+    <ul class="ck-list">
+      <li><span class="ck"><svg viewBox="0 0 12 10" fill="none"><polyline points="1,5 4.5,8.5 11,1" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Programa de acompanhamento detalhado ao longo de 3 meses (3 consultas)</li>
+      <li><span class="ck"><svg viewBox="0 0 12 10" fill="none"><polyline points="1,5 4.5,8.5 11,1" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Plano alimentar personalizado e ajustado à sua rotina real</li>
+      <li><span class="ck"><svg viewBox="0 0 12 10" fill="none"><polyline points="1,5 4.5,8.5 11,1" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Suporte próximo via WhatsApp: acompanhamento de verdade</li>
+      <li><span class="ck"><svg viewBox="0 0 12 10" fill="none"><polyline points="1,5 4.5,8.5 11,1" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Estratégias para lidar com ansiedade alimentar e gatilhos do estresse</li>
+      <li><span class="ck"><svg viewBox="0 0 12 10" fill="none"><polyline points="1,5 4.5,8.5 11,1" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Ajustes contínuos no processo — sem precisar começar do zero</li>
+      <li><span class="ck"><svg viewBox="0 0 12 10" fill="none"><polyline points="1,5 4.5,8.5 11,1" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Foco na consistência e resultados sustentáveis a longo prazo</li>
+    </ul>
+    <div style="margin-top:32px"><a href="https://wa.me/5521991009723" class="btn" target="_blank" rel="noopener">Quero saber como funciona o programa</a></div>
+  </div>
+</section>
+
+<section class="pq">
+  <div class="c">
+    <p class="stag">Pré-qualificação</p>
+    <h2>Esse acompanhamento<br>é feito <em>para você que…</em></h2>
+    <div class="pq-grid">
+      <div class="pqc y"><p class="pql">É pra você que</p><ul><li>Busca atendimento estritamente particular</li><li>Quer acompanhamento com estratégia e suporte</li><li>Já tentou sozinha e quer um método adaptado à sua rotina</li><li>Deseja resultado com consistência e saúde</li><li>Valoriza personalização e acompanhamento de verdade</li></ul></div>
+      <div class="pqc n"><p class="pql">Não é pra você se</p><ul><li>Procura atendimento por plano de saúde/convênio</li><li>Quer apenas uma consulta pontual sem continuidade</li><li>Busca algo genérico, sem acompanhamento ou dieta pronta</li><li>Não está disposta a seguir um processo de fato</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="deps">
+  <div class="cw">
+    <p class="stag" style="text-align:center">Resultados reais</p>
+    <h2 style="text-align:center">O que as pacientes<br><em>estão dizendo</em></h2>
+    <div class="dep-grid">
+      <div class="dep-card"><img src="img/dep4.webp" alt="Depoimento de paciente" loading="lazy" width="420" height="142"><div class="dep-info"><span class="badge">Paciente real</span></div></div>
+      <div class="dep-card"><img src="img/dep1.webp" alt="Depoimento de paciente" loading="lazy" width="420" height="155"><div class="dep-info"><span class="badge">Paciente real</span></div></div>
+      <div class="dep-card"><img src="img/dep2.webp" alt="Depoimento de paciente" loading="lazy" width="420" height="208"><div class="dep-info"><span class="badge">Paciente real</span></div></div>
+      <div class="dep-card"><img src="img/dep3.webp" alt="Depoimento de paciente" loading="lazy" width="420" height="251"><div class="dep-info"><span class="badge">Paciente real</span></div></div>
+      <div class="dep-card"><img src="img/dep5.webp" alt="Depoimento de paciente" loading="lazy" width="420" height="137"><div class="dep-info"><span class="badge">Paciente real</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sobre">
+  <div class="c">
+    <div class="sobre-in">
+      <div class="fotos">
+        <div class="foto-main">
+          <img src="img/foto_main.webp" alt="Anna Carolina Nutricionista" width="180" height="240" fetchpriority="high">
+        </div>
+        <div class="foto-thumbs">
+          <img src="img/foto_t1.webp" alt="Anna Carolina" loading="lazy" width="87" height="87">
+          <img src="img/foto_t2.webp" alt="Anna Carolina" loading="lazy" width="87" height="87">
+        </div>
+      </div>
+      <div>
+        <p class="stag">Quem é Anna Carolina</p>
+        <h2>Especialista em<br><em>emagrecimento feminino</em></h2>
+        <p>Sou nutricionista especializada em emagrecimento feminino e cirurgia bariátrica. Trabalho com mulheres que já tentaram de tudo — e finalmente encontraram um método que respeita a vida real delas.</p>
+        <p>Meu acompanhamento não é uma dieta com lista de proibidos. É uma estratégia construída para a sua rotina, com suporte real e foco em resultado sustentável.</p>
+        <p>Atendo em São Gonçalo e em Icaraí, Niterói.</p>
+        <div style="margin-top:20px"><a href="https://wa.me/5521991009723" class="btn" target="_blank" rel="noopener">Quero ver se esse acompanhamento é pra mim</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="gstrip">
+  <div class="gin">
+    <svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M43.6 20H24v8h11.3C33.6 32.4 29.3 35 24 35c-6.1 0-11-4.9-11-11s4.9-11 11-11c2.8 0 5.3 1 7.2 2.8l5.7-5.7C33.5 7.1 29 5 24 5 13 5 4 14 4 25s9 20 20 20c11 0 19.4-8 19.4-19.4 0-1.2-.1-2.4-.4-3.6z"/></svg>
+    <div class="gtxt"><div class="gstars">★★★★★</div><strong>Anna Carolina no Google</strong> · <a href="https://share.google/YLEquv2JdTyQEJjWM" target="_blank" rel="noopener">Ver avaliações →</a></div>
+  </div>
+</div>
+
+<section class="ctaf">
+  <div class="c">
+    <h2>Pronta para parar de<br><em>tentar sozinha?</em></h2>
+    <p>Clica no botão, preencha o formulário rápido e me mande uma mensagem pra começarmos o contato.</p>
+    <a href="https://wa.me/5521991009723" class="btn-w" target="_blank" rel="noopener">Quero falar sobre o acompanhamento particular</a>
+    <p class="ctrust">Sem compromisso · Atendimento humanizado · Resultado sustentável</p>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="c">
+    <p class="stag">Dúvidas frequentes</p>
+    <h2>Perguntas que<br><em>todo mundo faz</em></h2>
+    <div class="faq-list">
+      <div class="fi"><div class="fq">Como funciona o acompanhamento?<span class="ficon">+</span></div><div class="fa">O programa tem duração de 3 meses, com 3 consultas presenciais. Entre as consultas, você conta com suporte via WhatsApp e plano alimentar ajustado conforme sua rotina.</div></div>
+      <div class="fi"><div class="fq">Precisa fazer academia?<span class="ficon">+</span></div><div class="fa">Não é obrigatório. O foco é alimentação estratégica. Exercício é bem-vindo, mas não é requisito.</div></div>
+      <div class="fi"><div class="fq">Vou ter que seguir uma dieta muito restritiva?<span class="ficon">+</span></div><div class="fa">Não. O plano é construído junto com você, levando em conta sua rotina, gostos e realidade.</div></div>
+      <div class="fi"><div class="fq">E se eu tiver uma semana difícil?<span class="ficon">+</span></div><div class="fa">O suporte contínuo existe exatamente para isso. Quando a vida apertar, a gente ajusta — sem começar do zero.</div></div>
+      <div class="fi"><div class="fq">Você atende pacientes bariátricos?<span class="ficon">+</span></div><div class="fa">Sim. Tenho especialidade em atendimento pós-cirurgia bariátrica. Entre em contato para conversarmos.</div></div>
+      <div class="fi"><div class="fq">Onde fica o consultório?<span class="ficon">+</span></div><div class="fa">Atendo no Centro de São Gonçalo e em Icaraí, Niterói. Na primeira conversa combinamos o local.</div></div>
+      <div class="fi"><div class="fq">Você atende por plano de saúde ou convênio?<span class="ficon">+</span></div><div class="fa">Não. O atendimento é particular, justamente para permitir uma condução mais individualizada, estratégica e próxima, com foco em resultado real e acompanhamento de verdade.</div></div>
+    </div>
+    <div style="margin-top:36px;text-align:center"><a href="https://wa.me/5521991009723" class="btn" target="_blank" rel="noopener">Quero entender o acompanhamento</a></div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Anna Carolina · Nutricionista · São Gonçalo e Icaraí, Niterói</p>
+  <p style="margin-top:4px"><a href="https://wa.me/5521991009723" target="_blank">WhatsApp</a> · <a href="https://www.instagram.com/nutri.annacarol/" target="_blank">Instagram</a> · <a href="https://share.google/YLEquv2JdTyQEJjWM" target="_blank">Google</a></p>
+</footer>
+
+<div class="sticky">
+  <a href="https://wa.me/5521991009723" target="_blank" rel="noopener">Falar sobre acompanhamento particular →</a>
+</div>
+
+<!-- Modal Qualificador (WhatsApp) -->
+<div class="modal-overlay" id="waModal">
+  <div class="modal-box">
+    <button class="mc" id="closeModal">&times;</button>
+    <h3>Antes de falarmos...</h3>
+    <p>Preencha de forma rápida para eu entender melhor como posso te ajudar com o acompanhamento.</p>
+    <form id="waForm">
+      
+      <!-- ETAPA 1 -->
+      <div id="waStep1">
+        <div class="fg">
+          <label>Qual o seu nome?</label>
+          <input type="text" id="waNome" placeholder="Ex: Maria Eduarda" required>
+        </div>
+        <div class="fg">
+          <label>Seu WhatsApp (com DDD)</label>
+          <input type="tel" id="waTel" placeholder="(21) 99999-9999" required>
+        </div>
+        <button type="button" class="btn-m" id="btnNextStep">Próxima Etapa →</button>
+      </div>
+
+      <!-- ETAPA 2 -->
+      <div id="waStep2" style="display:none;">
+        <div class="fg">
+          <label>Qual seu principal objetivo hoje?</label>
+          <select id="waObj" required>
+            <option value="" disabled selected>Selecione uma opção</option>
+            <option value="Emagrecimento sustentável">Emagrecimento sustentável</option>
+            <option value="Melhorar saúde e rotina">Melhorar saúde e rotina</option>
+            <option value="Acompanhamento pós-bariátrica">Acompanhamento pós-bariátrica</option>
+            <option value="Outro objetivo">Outro objetivo</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label>Você busca atendimento online ou presencial?</label>
+          <select id="waLocal" required>
+            <option value="" disabled selected>Selecione uma opção</option>
+            <option value="Presencial em São Gonçalo">Presencial em São Gonçalo</option>
+            <option value="Presencial em Icaraí">Presencial em Icaraí</option>
+            <option value="Online">Online</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label>Já fez acompanhamento nutricional antes?</label>
+          <select id="waAntes" required>
+            <option value="" disabled selected>Selecione uma opção</option>
+            <option value="Sim, mas não consegui manter">Sim, mas não consegui manter</option>
+            <option value="Não, será a primeira vez">Não, será a primeira vez</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label>Você está buscando atendimento particular?</label>
+          <select id="waPart" required>
+            <option value="" disabled selected>Selecione uma opção</option>
+            <option value="Sim, busco particular">Sim, busco particular</option>
+            <option value="Não, busco convênio">Não, busco convênio (Não atendemos)</option>
+          </select>
+        </div>
+        <div style="display:flex;gap:10px;margin-top:20px;">
+          <button type="button" class="btn-m" id="btnPrevStep" style="background:#EAD9CB;color:var(--td);margin-top:0;width:30%">←</button>
+          <button type="submit" class="btn-m" id="btnSubmitForm" style="margin-top:0;width:70%">Falar com a Anna no WhatsApp</button>
+        </div>
+      </div>
+
+    </form>
+  </div>
+</div>
+
+<script>
+document.querySelectorAll('.fi').forEach(function(i){
+  i.addEventListener('click',function(){
+    var o=i.classList.contains('open');
+    document.querySelectorAll('.fi').forEach(function(x){x.classList.remove('open')});
+    if(!o)i.classList.add('open');
+  });
+});
+
+const waModal = document.getElementById('waModal');
+const closeModal = document.getElementById('closeModal');
+const waForm = document.getElementById('waForm');
+const waStep1 = document.getElementById('waStep1');
+const waStep2 = document.getElementById('waStep2');
+const btnNextStep = document.getElementById('btnNextStep');
+const btnPrevStep = document.getElementById('btnPrevStep');
+const btnSubmitForm = document.getElementById('btnSubmitForm');
+const waNome = document.getElementById('waNome');
+const waTel = document.getElementById('waTel');
+
+// Substitua esta URL pelo link que você copiou do Google Apps Script
+const URL_GOOGLE_SCRIPT = "https://script.google.com/macros/s/AKfycbxr0sEepXF1yGWsxmb18n4VxbcpNnQSxGAVkWhdPQJ98xOsgnWelz0upoMN_seaQp-1Sw/exec";
+
+// Funcionalidade de transição
+btnNextStep.addEventListener('click', () => {
+  if(!waNome.value || !waTel.value) {
+    alert("Por favor, preencha seu nome e telefone para continuar.");
+    return;
+  }
+  waStep1.style.display = 'none';
+  waStep2.style.display = 'block';
+});
+
+btnPrevStep.addEventListener('click', () => {
+  waStep2.style.display = 'none';
+  waStep1.style.display = 'block';
+});
+
+function resetModal() {
+  waStep2.style.display = 'none';
+  waStep1.style.display = 'block';
+  waForm.reset();
+  btnSubmitForm.innerText = 'Falar com a Anna no WhatsApp';
+}
+
+// Interceptar cliques nos botões da página
+document.querySelectorAll('a[href^="https://wa.me"], a.btn, a.btn-w').forEach(btn => {
+  btn.addEventListener('click', function(e){
+    e.preventDefault();
+    waModal.classList.add('active');
+  });
+});
+
+closeModal.addEventListener('click', () => { waModal.classList.remove('active'); resetModal(); });
+waModal.addEventListener('click', (e) => { if(e.target === waModal) { waModal.classList.remove('active'); resetModal(); }});
+
+function redirecionarWhatsapp(nome, obj, local, antes, part){
+  if(typeof fbq !== 'undefined') fbq('track', 'Lead');
+  const text = `Oi, nutri! Me chamo ${nome}, vi as informações sobre o acompanhamento e gostaria de saber mais.\n\n*Meu objetivo:* ${obj}\n*Formato:* ${local}\n*Já fez antes?* ${antes}\n*Particular?* ${part}`;
+  const endUrl = 'https://wa.me/5521991009723?text=' + encodeURIComponent(text);
+  window.open(endUrl, '_blank');
+  waModal.classList.remove('active');
+  resetModal();
+}
+
+waForm.addEventListener('submit', function(e) {
+  e.preventDefault();
+  
+  const nome = waNome.value;
+  const telefone = waTel.value;
+  const obj = document.getElementById('waObj').value;
+  const local = document.getElementById('waLocal').value;
+  const antes = document.getElementById('waAntes').value;
+  const part = document.getElementById('waPart').value;
+  
+  btnSubmitForm.innerText = 'Enviando...';
+
+  // Enviar para o Google Sheets via Web App
+  const formData = new FormData();
+  formData.append('Data', new Date().toLocaleString('pt-BR'));
+  formData.append('Nome', nome);
+  formData.append('Telefone', telefone);
+  formData.append('Objetivo', obj);
+  formData.append('Local', local);
+  formData.append('Tinha_Acompanhamento_Antes', antes);
+  formData.append('Busca_Particular_ou_Convenio', part);
+
+  if (URL_GOOGLE_SCRIPT !== "COLE_AQUI_A_URL_DO_APP_SCRIPT") {
+    fetch(URL_GOOGLE_SCRIPT, { method: 'POST', body: formData, mode: 'no-cors' })
+      .then(res => redirecionarWhatsapp(nome, obj, local, antes, part))
+      .catch(err => {
+        console.error("Erro ao salvar planilha", err);
+        redirecionarWhatsapp(nome, obj, local, antes, part); // Redireciona mesmo em erro
+      });
+  } else {
+    // Caso ainda não tenha colocado a URL
+    redirecionarWhatsapp(nome, obj, local, antes, part);
+  }
+});
+</script>
+</body>
+</html>
